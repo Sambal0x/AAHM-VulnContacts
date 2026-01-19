@@ -5,10 +5,7 @@
     <uses-permission android:name="android.permission.READ_CONTACTS"/>
 
 
-    <applicationx-special/nautilus-clipboard
-    copy
-    file:///var/run/vmblock-fuse/blockdir/wYQJxo/Unalloc_27645_22599593984_23677415424
-
+    <application
     android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
